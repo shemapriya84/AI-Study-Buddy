@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">AI Study Buddy</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explain">Explain</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_quiz">Quiz</string>
+    <string name="nav_qa">Q&amp;A</string>
+    <string name="home_greeting">Ready to learn something new?</string>
+    <string name="home_subtitle">Pick a study mode or enter any topic below.</string>
+    <string name="home_topic_hint">e.g. Photosynthesis, Python loops, WWI…</string>
+    <string name="explain_title">Topic Explainer</string>
+    <string name="explain_subtitle">Get clear, student-friendly explanations with analogies and key takeaways.</string>
+    <string name="notes_title">Study Notes</string>
+    <string name="notes_subtitle">Turn any topic or pasted text into structured revision notes.</string>
+    <string name="quiz_title">Practice Quiz</string>
+    <string name="quiz_subtitle">Test your knowledge with instant multiple-choice quizzes and feedback.</string>
+    <string name="qa_title">Ask Study Buddy</string>
+    <string name="qa_subtitle">Ask any question and get step-by-step tutor answers.</string>
+    <string name="error_empty_topic">Please enter a topic first.</string>
+    <string name="error_empty_question">Please enter a question to ask.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "AI Study Buddy",
+  "description": "A beginner-friendly AI-powered study companion with topic explanations, automatic study notes, multiple-choice quizzes, and interactive Q&A powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
